@@ -180,7 +180,7 @@ public class GaleriHewan extends JFrame {
 
     private void konfirmasiKeluar() {
         int pilihan = JOptionPane.showConfirmDialog(this,
-                "Kamu yakin gamau sapa mereka :(",
+                "Kamu yakin gamau sapa mereka :",
                 "Konfirmasi Keluar",
                 JOptionPane.YES_NO_OPTION);
         if (pilihan == JOptionPane.YES_OPTION) {
