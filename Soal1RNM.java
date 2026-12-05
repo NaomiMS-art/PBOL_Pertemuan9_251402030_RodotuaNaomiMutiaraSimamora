@@ -4,11 +4,11 @@ import java.awt.event.*;
 import java.io.File;
 import javax.swing.border.Border;
 
-public class GaleriHewan extends JFrame {
+public class Soal1RNM extends JFrame {
 
     private static final int UKURAN_GAMBAR = 190;
 
-    public GaleriHewan() {
+    public Soal1RNM() {
         super("Galeri Hewan");
         setSize(750, 480);
         setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
@@ -195,7 +195,7 @@ public class GaleriHewan extends JFrame {
             System.out.println("Look and Feel sistem tidak dapat dipakai: " + e.getMessage());
         }
         SwingUtilities.invokeLater(() -> {
-            new GaleriHewan().setVisible(true);
+            new Soal1RNM().setVisible(true);
         });
     }
 }
